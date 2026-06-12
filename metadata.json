@@ -1,0 +1,6 @@
+{
+  "name": "Aurora Hub Dashboard",
+  "description": "A premium web dashboard and builder for the Blox Fruits Aurora Hub Roblox script. Customize settings, generate optimized Lua code, analyze execution features, and consult with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
